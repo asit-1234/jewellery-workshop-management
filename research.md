@@ -54,3 +54,24 @@ Source 2: Just Udhari
 Website: https://www.justudhari.com/
 
 The official website describes jewellery software with accounting, customer management, stock, order and repair management. It helped us understand that several proposed features already exist in commercial products.
+6. Additional Fieldwork Findings
+
+During the interview, I learned that the goldsmith works independently and manages multiple customer commitments.
+
+He maintains separate notebooks for orders, repairs and customer credit.
+
+Managing several pending tasks makes it difficult to remember which work needs attention first and which delivery commitments are approaching.
+
+His work priorities depend on delivery dates, customer urgency and the pending work he needs to remember.
+
+7. Refined Project Direction
+
+WorkshopFlow is proposed as an intelligent workload and commitment assistant for independent goldsmiths.
+
+The proposed system will investigate:
+
+1. Daily work prioritisation.
+2. Upcoming delivery alerts.
+3. Identification of potentially delayed commitments.
+4. Customer urgency tracking.
+5. A consolidated daily pending-work list.
