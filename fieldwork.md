@@ -53,3 +53,21 @@ Managing customer orders, repairs, credit records and delivery commitments acros
 7. Proposed Project Direction
 
 WorkshopFlow will investigate whether a simple workload and commitment assistant can help an independent goldsmith organise pending work, prioritise tasks and monitor approaching delivery commitments.
+8. Workload Prioritisation Findings
+
+The goldsmith works independently and manages multiple customer commitments.
+
+During the interview, I learned that deciding which task to complete first depends on delivery dates, customer urgency and pending work.
+
+Managing several commitments simultaneously creates a need for better workload organisation.
+
+9. WorkshopFlow Validation Opportunity
+
+The proposed system will investigate:
+
+1. How to prioritise pending tasks.
+2. How to identify approaching delivery deadlines.
+3. How accepting urgent work affects existing commitments.
+4. How to provide a useful daily workload summary.
+
+These proposed capabilities will be evaluated using genuine workshop records and feedback from the goldsmith.
