@@ -64,14 +64,28 @@ Managing several pending tasks makes it difficult to remember which work needs a
 
 His work priorities depend on delivery dates, customer urgency and the pending work he needs to remember.
 
-7. Refined Project Direction
+7.Refined Project Direction: WorkshopFlow
 
-WorkshopFlow is proposed as an intelligent workload and commitment assistant for independent goldsmiths.
+WorkshopFlow is an Intelligent Workload and Commitment Assistant designed for independent goldsmiths.
 
-The proposed system will investigate:
+Problem
 
-1. Daily work prioritisation.
-2. Upcoming delivery alerts.
-3. Identification of potentially delayed commitments.
-4. Customer urgency tracking.
-5. A consolidated daily pending-work list.
+Independent goldsmiths often manage multiple customer commitments while working alone. Managing separate records and deciding which task requires attention first can create difficulties.
+
+Proposed Differentiating Capabilities
+
+1. Workload-aware task prioritisation.
+2. Delivery delay-risk analysis.
+3. Priority-change impact analysis.
+4. Daily work recommendations.
+5. What-if workload simulation.
+
+Example Scenario
+
+If a goldsmith accepts an urgent new order while already having several pending orders, WorkshopFlow will analyse how the additional work could affect existing delivery commitments.
+
+Project Objective
+
+To investigate whether workload intelligence can help independent goldsmiths make better daily work-priority decisions.
+
+These capabilities are proposed features and will be evaluated through actual workshop data and user feedback.
