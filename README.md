@@ -104,7 +104,9 @@ Observation date: [12 December 2026]
 
 11. Demonstration
 
-Screen recording: [Add your recording link here]
+Screen recording: ## Project Demo
+
+[Watch the WorkshopFlow Demo](WorkshopFlow_Demo.mp4)
 
 ---
 
