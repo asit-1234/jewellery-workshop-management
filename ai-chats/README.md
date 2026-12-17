@@ -1,0 +1,1 @@
+This folder contains relevant AI-assisted conversations used during the development and testing of WorkshopFlow.
