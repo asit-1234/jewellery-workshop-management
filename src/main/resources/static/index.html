@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkshopFlow | Workshop Intelligence</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">W</div>
+            <div>
+                <h1>WorkshopFlow</h1>
+                <p>Intelligent Workshop Management</p>
+            </div>
+        </div>
+        <span class="archive-label">HISTORICAL DATA</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">WORKSHOP OVERVIEW</p>
+                <h2>Understand your workshop better.</h2>
+                <p>Explore historical orders, repairs, priorities and scheduled workloads.</p>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <p>Total Records</p>
+                <h2 id="totalRecords">--</h2>
+                <span>Orders and repairs</span>
+            </article>
+
+            <article class="stat-card">
+                <p>Total Orders</p>
+                <h2 id="totalOrders">--</h2>
+                <span>Historical orders</span>
+            </article>
+
+            <article class="stat-card">
+                <p>Total Repairs</p>
+                <h2 id="totalRepairs">--</h2>
+                <span>Historical repairs</span>
+            </article>
+
+            <article class="stat-card">
+                <p>Urgent Records</p>
+                <h2 id="urgentRecords">--</h2>
+                <span>Marked urgent in dataset</span>
+            </article>
+        </section>
+
+        <section class="content-grid">
+
+            <article class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Workload Distribution</h3>
+                        <p>Orders compared with repairs</p>
+                    </div>
+                </div>
+
+                <div class="distribution">
+                    <div class="distribution-item">
+                        <span>Orders</span>
+                        <div class="bar-track">
+                            <div id="orderBar" class="bar order-bar"></div>
+                        </div>
+                        <strong id="orderPercentage">--</strong>
+                    </div>
+
+                    <div class="distribution-item">
+                        <span>Repairs</span>
+                        <div class="bar-track">
+                            <div id="repairBar" class="bar repair-bar"></div>
+                        </div>
+                        <strong id="repairPercentage">--</strong>
+                    </div>
+                </div>
+            </article>
+
+            <article class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Schedule Insights</h3>
+                        <p>Based on recorded date gaps</p>
+                    </div>
+                </div>
+
+                <div class="insight-row">
+                    <span>Average scheduled gap</span>
+                    <strong id="averageGap">--</strong>
+                </div>
+
+                <div class="insight-row">
+                    <span>Shortest scheduled gap</span>
+                    <strong id="shortestGap">--</strong>
+                </div>
+
+                <div class="insight-row">
+                    <span>Short-schedule flags</span>
+                    <strong id="riskFlags">--</strong>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="panel records-panel">
+            <div class="panel-heading">
+                <div>
+                    <h3>Workshop Records</h3>
+                    <p>Search historical order and repair records</p>
+                </div>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search record ID..."
+                    >
+                    </div>
+                    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Record ID</th>
+            <th>Type</th>
+            <th>Date Received</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Priority</th>
+          </tr>
+        </thead>
+        <tbody id="recordsTable">
+          <tr>
+            <td colspan="6">Loading records...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>WorkshopFlow · Historical Workshop Data Analysis</p>
+  </footer>
+
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
